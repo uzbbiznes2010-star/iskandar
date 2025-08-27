@@ -1,0 +1,315 @@
+/* Umumiy stillar */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    border-top: 5px solid orange;
+    background-color: white;
+}
+
+/* Logo qismi */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 30px;
+    margin-right: 10px;
+}
+
+.logo span {
+    font-size: 20px;
+    color: #666;
+}
+
+.logo strong {
+    color: orange;
+}
+
+/* Menyu havolalari */
+.nav-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+}
+
+.nav-links a:first-child {
+    color: orange;
+    border-bottom: 1px solid orange;
+}
+
+/* Tugma */
+.signup-btn {
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #f1f1f1;
+}
+
+.book-banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1e1e1e;
+    padding: 60px 40px;
+    color: white;
+}
+
+/* Chap tomon (matn) */
+.banner-left {
+    flex: 1;
+    padding-right: 30px;
+}
+
+.banner-left .orange-line {
+    width: 40px;
+    height: 3px;
+    background-color: orange;
+    margin-bottom: 20px;
+}
+
+.banner-left h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.banner-left p {
+    font-size: 15px;
+    color: #ddd;
+    margin-bottom: 25px;
+}
+
+.banner-left button {
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* O'ng tomon (rasm) */
+.banner-right {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-right img {
+    max-width: 100%;
+    max-height: 350px;
+    border-radius: 10px;
+    z-index: 2;
+    position: relative;
+}
+
+.img-border {
+    position: absolute;
+    bottom: -15px;
+    right: -15px;
+    width: 90%;
+    height: 90%;
+    background-color: orange;
+    border-radius: 10px;
+    z-index: 1;
+}
+.features {
+    background-color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.features-header {
+    margin-bottom: 40px;
+}
+
+.features-header .orange-line {
+    width: 40px;
+    height: 3px;
+    background-color: orange;
+    margin: 0 auto 10px;
+}
+
+.features-header h2 {
+    font-size: 28px;
+    color: #111;
+    line-height: 1.4;
+}
+
+.feature-cards {
+    display: flex;               /* 🔸 BU YERDA! */             /* Kichik ekranda pastga tushadi */
+    justify-content: center;     /* Markazga tekislash */
+    gap: 30px;                   /* Oraliq */
+}
+
+.card {
+    background-color: #fff;
+    padding: 20px;
+    max-width: 300px;
+    text-align: center;
+}
+
+.icon {
+    font-size: 35px;
+    background-color: #ffe0b3;
+    color: orange;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    margin: 0 auto 15px;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #222;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+}
+.promo {
+    display: flex;
+    background-color: #1e1e1e;
+    color: white;
+    padding: 40px;
+    border-radius: 10px;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Chap qism */
+.promo .left {
+    flex: 1;
+    min-width: 280px;
+}
+
+.promo h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.promo p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #ddd;
+}
+
+.promo .highlight {
+    color: orange;
+    font-weight: bold;
+}
+
+.promo button {
+    background-color: #b05c17;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* O‘ng qism */
+.promo .right {
+    flex: 1;
+    min-width: 250px;
+}
+
+.promo img {
+    width: 100%;
+    border-radius: 10px;
+}
+.site-footer {
+    background-color: #f9f9f9;
+    padding: 40px;
+    font-family: sans-serif;
+    color: #333;
+}
+
+.footer-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-top: 1px solid #ccc;
+    padding-top: 30px;
+    gap: 30px;
+}
+
+/* Logotip */
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+}
+
+.footer-logo img {
+    width: 30px;
+}
+
+/* Linklar */
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    text-align: left;
+}
+
+.footer-links h4 {
+    color: orange;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    font-size: 14px;
+    margin-bottom: 6px;
+    cursor: pointer;
+}
+
+/* Ijtimoiy tarmoqlar */
+.footer-social {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-social img {
+    width: 20px;
+    height: 20px;
+}
